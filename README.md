@@ -50,6 +50,13 @@ I'm interested in **AI for biology**: models that don't just predict, but can ex
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=white" alt="Linux">
 </p>
 
+### 🐍 Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shahmahmudhasanrhythm/shahmahmudhasanrhythm/output/snake-dark.svg">
+  <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/shahmahmudhasanrhythm/shahmahmudhasanrhythm/output/snake.svg" width="100%">
+</picture>
+
 ### 📄 Also
 
 - Preprint: [*CoreSpace: The Overlooked Core of the Earth in the Context of Space Exploration*](https://doi.org/10.5281/zenodo.17293361) (Zenodo, 2025)
