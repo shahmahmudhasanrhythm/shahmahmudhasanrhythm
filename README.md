@@ -1,30 +1,56 @@
-### Hi, I'm Rhythm 👋
+<p align="center">
+  <img src="assets/banner.svg" alt="Shah Mahmud Hasan Rhythm: AI × Biology" width="100%">
+</p>
 
-I'm a first-year **Artificial Intelligence** undergraduate at **Westlake University** (Hangzhou, China), from Dinajpur, Bangladesh. I build LLM-powered tools and I'm doing research on making biology foundation models explain themselves.
+<p align="center">
+  <a href="https://www.linkedin.com/in/shah-mahmud-hasan-rhythm-9950b4378/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:shahmahmudhasanrhythm@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://img.shields.io/badge/Westlake%20University-AI%20'30-5eead4?style=for-the-badge&labelColor=101a33" alt="Westlake University">
+  <img src="https://img.shields.io/badge/Open%20to-Summer%202027%20internships-a78bfa?style=for-the-badge&labelColor=101a33" alt="Open to internships">
+</p>
 
-- 🔬 **Researching:** TEKT, a fusion layer that connects biology foundation models to LLMs so their predictions come with explanations
-- 🛠️ **Building:** multi-agent LLM apps with RAG, tool calling and vector search
-- 📚 **Learning:** machine learning fundamentals (scikit-learn → PyTorch), linear algebra, calculus
-- 🤝 **Open to:** summer 2027 research or ML/software internships
-- 📫 **Reach me:** shahmahmudhasanrhythm@gmail.com · [LinkedIn](https://www.linkedin.com/in/shah-mahmud-hasan-rhythm-9950b4378/)
+### 👋 Hi, I'm Rhythm
 
----
+First-year **Artificial Intelligence** student at **Westlake University** (Hangzhou), from Dinajpur, Bangladesh 🇧🇩.
+I'm interested in **AI for biology**: models that don't just predict, but can explain *why*.
 
-#### Featured projects
+- 🔬 **Research:** TEKT, connecting biology foundation models to LLMs so their predictions come with explanations
+- 🧪 **Building:** tools for real lab problems (gel analysis, single-cell annotation) and multi-agent LLM apps
+- 📚 **Learning:** machine learning from first principles, linear algebra, molecular biology
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**GelScope**](https://github.com/shahmahmudhasanrhythm/gelscope) | Finds lanes and bands in a DNA gel photo and estimates fragment sizes from the ladder; checks cloning results | Python · NumPy · SciPy · Streamlit |
-| [**CellChat**](https://github.com/shahmahmudhasanrhythm/cellchat) | Clusters single-cell RNA data, annotates cell types from marker genes, and explains them with an LLM grounded in evidence | Python · Scanpy · scikit-learn · LLMs |
-| [**Verdict.AI**](https://github.com/shahmahmudhasanrhythm/ai-adjudicator) | Four AI agents debate an engineering proposal and return a cited verdict, with a benchmark against a single model | TypeScript · Next.js · Vercel AI SDK · Supabase · Gemini · Llama 3.3 |
-| [**AI Opportunity Agent**](https://github.com/shahmahmudhasanrhythm/ai-opportunity-agent) | Finds undergraduate AI internships and research programs and extracts deadlines and eligibility | Python · Streamlit · Gemini API · SerpAPI |
-| **TEKT** *(research, in progress)* | Evaluation harness and text corpus for explainable biology foundation models | Python · LLMs (Qwen) |
+### 🧪 Projects
 
-#### Tools I use
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/shahmahmudhasanrhythm/gelscope"><img src="assets/gelscope.png" alt="GelScope"></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/shahmahmudhasanrhythm/cellchat"><img src="assets/cellchat.png" alt="CellChat"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/shahmahmudhasanrhythm/ai-adjudicator"><img src="assets/verdict-ai.png" alt="Verdict.AI"></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/shahmahmudhasanrhythm/ai-opportunity-agent"><img src="assets/opportunity-agent.png" alt="Opportunity Agent"></a></td>
+  </tr>
+</table>
 
-`Python` `TypeScript` `JavaScript` `NumPy` `SciPy` `pandas` `scikit-learn` `Scanpy` `Streamlit` `Next.js` `React` `Tailwind` `Supabase` `Git` `Linux` `LLM APIs` `RAG`
+### 🛠️ Tools
 
-#### Also
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript">
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
+<img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white" alt="SciPy">
+<img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas">
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white" alt="React">
+<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind">
+<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase">
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit">
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=white" alt="Linux">
+</p>
 
-- 📄 Preprint: [*CoreSpace: The Overlooked Core of the Earth in the Context of Space Exploration*](https://doi.org/10.5281/zenodo.17293361) (Zenodo, 2025)
-- 🎓 Harvard CS50x · Content manager at ZNotes (6M+ learners) · Co-founder of Chesta Academy
+### 📄 Also
+
+- Preprint: [*CoreSpace: The Overlooked Core of the Earth in the Context of Space Exploration*](https://doi.org/10.5281/zenodo.17293361) (Zenodo, 2025)
+- Harvard CS50x · Academics content manager at **ZNotes** (6M+ learners) · Co-founder of **Chesta Academy**, a free O Level program
