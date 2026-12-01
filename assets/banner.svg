@@ -18,7 +18,7 @@
     <text x="60" y="112" fill="#94a3b8" font-size="18" letter-spacing="4" font-weight="600">AI × BIOLOGY</text>
     <text x="58" y="168" fill="#f8fafc" font-size="42" font-weight="700">Shah Mahmud Hasan Rhythm</text>
     <rect x="60" y="186" width="120" height="4" rx="2" fill="url(#accent)"/>
-    <text x="60" y="228" fill="#cbd5e1" font-size="20">AI undergrad @ Westlake University · building tools that make</text>
-    <text x="60" y="256" fill="#cbd5e1" font-size="20">biology models explain themselves</text>
+    <text x="60" y="228" fill="#cbd5e1" font-size="20">AI undergrad @ Westlake University · building AI tools for</text>
+    <text x="60" y="256" fill="#cbd5e1" font-size="20">biology, from gel photos to single-cell data</text>
   </g>
 </svg>

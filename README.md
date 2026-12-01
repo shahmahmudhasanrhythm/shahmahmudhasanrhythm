@@ -14,7 +14,7 @@
 First-year **Artificial Intelligence** student at **Westlake University** (Hangzhou), from Dinajpur, Bangladesh 🇧🇩.
 I'm interested in **AI for biology**: models that don't just predict, but can explain *why*.
 
-- 🔬 **Research:** TEKT, connecting biology foundation models to LLMs so their predictions come with explanations
+- 🔬 **Research:** undergraduate researcher in the Intelligent Spatial Medicine Lab at Westlake
 - 🧪 **Building:** tools for real lab problems (gel analysis, single-cell annotation) and multi-agent LLM apps
 - 📚 **Learning:** machine learning from first principles, linear algebra, molecular biology
 
