@@ -29,6 +29,10 @@ I'm interested in **AI for biology**: models that don't just predict, but can ex
     <td width="50%" valign="top"><a href="https://github.com/shahmahmudhasanrhythm/ai-adjudicator"><img src="assets/verdict-ai.png" alt="Verdict.AI"></a></td>
     <td width="50%" valign="top"><a href="https://github.com/shahmahmudhasanrhythm/ai-opportunity-agent"><img src="assets/opportunity-agent.png" alt="Opportunity Agent"></a></td>
   </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/shahmahmudhasanrhythm/camprep"><img src="assets/camprep.png" alt="camprep"></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/shahmahmudhasanrhythm/grab"><img src="assets/grab.png" alt="grab"></a></td>
+  </tr>
 </table>
 
 ### 🛠️ Tools
