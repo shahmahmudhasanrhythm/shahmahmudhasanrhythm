@@ -22,7 +22,7 @@ I'm interested in **AI for biology**: models that don't just predict, but can ex
 
 <table>
   <tr>
-    <td width="50%" valign="top"><a href="https://github.com/shahmahmudhasanrhythm/ST-Auditor"><img src="assets/st-auditor.png" alt="ST-Auditor"></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/shahmahmudhasanrhythm/ST-Auditor"><img src="assets/st-auditor.svg" alt="ST-Auditor"></a></td>
     <td width="50%" valign="middle">
       <b><a href="https://github.com/shahmahmudhasanrhythm/ST-Auditor">ST-Auditor</a></b>: AI models now predict gene expression from cheap H&amp;E slides, but they can't say which predictions to distrust. ST-Auditor learns from many models' out-of-fold mistakes and flags unreliable spots on organs it has never seen.
       <br><br>
@@ -35,16 +35,16 @@ I'm interested in **AI for biology**: models that don't just predict, but can ex
 
 <table>
   <tr>
-    <td width="50%" valign="top"><a href="https://github.com/shahmahmudhasanrhythm/gelscope"><img src="assets/gelscope.png" alt="GelScope"></a></td>
-    <td width="50%" valign="top"><a href="https://github.com/shahmahmudhasanrhythm/cellchat"><img src="assets/cellchat.png" alt="CellChat"></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/shahmahmudhasanrhythm/gelscope"><img src="assets/gelscope.svg" alt="GelScope: DNA gel analysis"></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/shahmahmudhasanrhythm/cellchat"><img src="assets/whycell.svg" alt="WhyCell: explainable single-cell annotation"></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="https://github.com/shahmahmudhasanrhythm/ai-adjudicator"><img src="assets/verdict-ai.png" alt="Verdict.AI"></a></td>
-    <td width="50%" valign="top"><a href="https://github.com/shahmahmudhasanrhythm/ai-opportunity-agent"><img src="assets/opportunity-agent.png" alt="Opportunity Agent"></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/shahmahmudhasanrhythm/ai-adjudicator"><img src="assets/tribunal.svg" alt="Tribunal: multi-agent LLM court"></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/shahmahmudhasanrhythm/ai-opportunity-agent"><img src="assets/lodestar.svg" alt="Lodestar: internship and research finder"></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="https://github.com/shahmahmudhasanrhythm/camprep"><img src="assets/camprep.png" alt="camprep"></a></td>
-    <td width="50%" valign="top"><a href="https://github.com/shahmahmudhasanrhythm/grab"><img src="assets/grab.png" alt="grab"></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/shahmahmudhasanrhythm/camprep"><img src="assets/camprep.svg" alt="camprep: Cambridge exam analyser"></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/shahmahmudhasanrhythm/grab"><img src="assets/grab.svg" alt="grab: bulk downloader"></a></td>
   </tr>
 </table>
 
