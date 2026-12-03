@@ -14,9 +14,22 @@
 First-year **Artificial Intelligence** student at **Westlake University** (Hangzhou), from Dinajpur, Bangladesh 🇧🇩.
 I'm interested in **AI for biology**: models that don't just predict, but can explain *why*.
 
-- 🔬 **Research:** undergraduate researcher in the Intelligent Spatial Medicine Lab at Westlake
+- 🔬 **Research:** undergraduate researcher in the Intelligent Spatial Medicine Lab at Westlake, working on [ST-Auditor](https://github.com/shahmahmudhasanrhythm/ST-Auditor)
 - 🧪 **Building:** tools for real lab problems (gel analysis, single-cell annotation) and multi-agent LLM apps
 - 📚 **Learning:** machine learning from first principles, linear algebra, molecular biology
+
+### 🔬 Research
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/shahmahmudhasanrhythm/ST-Auditor"><img src="assets/st-auditor.png" alt="ST-Auditor"></a></td>
+    <td width="50%" valign="middle">
+      <b><a href="https://github.com/shahmahmudhasanrhythm/ST-Auditor">ST-Auditor</a></b>: AI models now predict gene expression from cheap H&amp;E slides, but they can't say which predictions to distrust. ST-Auditor learns from many models' out-of-fold mistakes and flags unreliable spots on organs it has never seen.
+      <br><br>
+      On all 10 HEST-Benchmark organs (leave-one-organ-out) it beats the strongest baseline on 6, with a pooled gain of +0.026 AUROC (95% CI +0.018 to +0.034).
+    </td>
+  </tr>
+</table>
 
 ### 🧪 Projects
 
