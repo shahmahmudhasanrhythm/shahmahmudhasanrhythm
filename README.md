@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Shah Mahmud Hasan Rhythm: AI × Biology" width="100%">
+  <img src="assets/banner.svg" alt="Shah Mahmud Hasan Rhythm: AI × Biology. I do everything for my sunlit snow." width="100%">
 </p>
 
 <p align="center">
