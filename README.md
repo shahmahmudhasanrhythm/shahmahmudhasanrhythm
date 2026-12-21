@@ -35,6 +35,17 @@ I'm interested in **AI for biology**: models that don't just predict, but can ex
 
 <table>
   <tr>
+    <td width="50%" valign="top"><img src="assets/beejscope.svg" alt="BeejScope: laser speckle seed test"></td>
+    <td width="50%" valign="middle">
+      <b>BeejScope</b>: you can't tell a dead seed from a living one by looking at it, so a bad bag often shows itself only after sowing. BeejScope reads the seed's own activity with a laser pointer and a phone, and leaves the seed fit to plant.
+      <br><br>
+      The experiment compares fresh seeds with heat-killed and heat-aged ones, then germinates them to check each reading. Built by two of us for the 2nd Photon Cup at Westlake.
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
     <td width="50%" valign="top"><a href="https://github.com/shahmahmudhasanrhythm/gelscope"><img src="assets/gelscope.svg" alt="GelScope: DNA gel analysis"></a></td>
     <td width="50%" valign="top"><a href="https://github.com/shahmahmudhasanrhythm/cellchat"><img src="assets/whycell.svg" alt="WhyCell: explainable single-cell annotation"></a></td>
   </tr>
